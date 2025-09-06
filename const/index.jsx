@@ -69,4 +69,4 @@ export const ChainConfig = appConfigurationsMainNet.map((config) => ({
   },
 }));
 
-export const SECRET_KEY_STAGE = "6LeUA74rAAAAALyqXIxVHLJZs8xxNzCDB_faa40g";
+export const SECRET_KEY_STAGE = "6LeEM8ArAAAAAFIhzwEP_5oOoEe2mozWclBzLOE5";
