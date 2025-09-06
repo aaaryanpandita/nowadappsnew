@@ -22,13 +22,9 @@ const ReferralDashBoard = () => {
   const { data: userData, isPending: userDataPending } = useConnectWallet({
     walletAddress: address,
   });
-  const router = useRouter();
+  
 
-  useEffect(() => {
-  if (!isConnected) {
-    router.push('/');
-  }
-}, [isConnected, router]);
+  
 
   if (referredDataPending | userDataPending) {
     return (

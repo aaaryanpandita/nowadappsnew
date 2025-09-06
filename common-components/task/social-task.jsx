@@ -99,7 +99,7 @@ const SocialTask = ({ userDataRefetch }) => {
       if (!socialCheck?.twitter) {
         return false;
       }
-      if (Number(socialCheck?.share_number) < 3) {
+      if (Number(socialCheck?.share_number) < 1) {
         return false;
       }
 
@@ -272,9 +272,7 @@ const SocialTask = ({ userDataRefetch }) => {
                     setShareModalState(true);
                   }}
                 >
-                  {`Share${socialCheck.share_number ? ":" : " "} ${
-                    socialCheck.share_number || ""
-                  }`}
+                  {"Share"}
                 </button>
               </div>
               {/* //Referral/// */}
