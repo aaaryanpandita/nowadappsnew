@@ -57,17 +57,20 @@ const DailyTask = ({ dailyTaskRefetch: dailyTaskRefetchExternal }) => {
                     <div
                       key={idx}
                       className="bg-[#030705] flex flex-row justify-between items-center p-4 px-4 rounded-xl"
-                      onClick={() => {
-                        setCurrentTaskID(item?.id);
-                        completeTask({ id: item?.id });
-                      }}
+                      
                     >
                       <div>
                         <p className="font-semibold"> {item?.title}</p>
                         <p className="text-sm"> {item?.description}</p>
                       </div>
                       <Link href={item?.link || "#"} target="_blank">
-                        <div className="bg-[#00FFA933] p-0.5 rounded-sm">
+                        <div
+                          className="bg-[#00FFA933] p-0.5 rounded-sm"
+                         onClick={() => {
+                        setCurrentTaskID(item?.id);
+                        completeTask({ id: item?.id });
+                      }}
+                        >
                           {currentTaskID == item?.id && completeTaskPending ? (
                             <Loader />
                           ) : (
