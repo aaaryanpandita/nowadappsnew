@@ -25,7 +25,7 @@ const WalletTutorialSection = () => {
         <div className="flex bg-gray-900/30 rounded-lg p-1 mb-4 md:mb-5 max-w-xs mx-auto">
           <button
             onClick={() => setActiveTab('mobile')}
-            className={`flex items-center justify-center gap-1 md:gap-2 px-3 md:px-4 py-2 rounded-md font-medium transition-all flex-1 text-xs md:text-sm ${
+            className={`flex items-center justify-center gap-1 md:gap-2 px-3 md:px-4 py-2 rounded-md font-medium transition-all flex-1 text-xs md:text-sm cursor-pointer ${
               activeTab === 'mobile'
                 ? 'bg-[#00FFA9] text-black'
                 : 'text-gray-400 hover:text-white'
@@ -36,7 +36,7 @@ const WalletTutorialSection = () => {
           </button>
           <button
             onClick={() => setActiveTab('desktop')}
-            className={`flex items-center justify-center gap-1 md:gap-2 px-3 md:px-4 py-2 rounded-md font-medium transition-all flex-1 text-xs md:text-sm ${
+            className={`flex items-center justify-center gap-1 md:gap-2 px-3 md:px-4 py-2 rounded-md font-medium transition-all flex-1 text-xs md:text-sm cursor-pointer ${
               activeTab === 'desktop'
                 ? 'bg-[#00FFA9] text-black'
                 : 'text-gray-400 hover:text-white'
@@ -102,7 +102,7 @@ const WalletTutorialSection = () => {
             <div className="space-y-3 md:space-y-4">
               <div className="text-center">
                 <p className="text-gray-400 text-xs md:text-sm mb-3 md:mb-4">
-                  Connect Trust Wallet on desktop using WalletConnect
+                  Connect Trust Wallet on desktop using Wallet Extension
                 </p>
               </div>
 

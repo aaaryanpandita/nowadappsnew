@@ -323,7 +323,7 @@ const SocialTask = ({ userDataRefetch }) => {
           className="bg-[#00FFA9]/10 border border-[#00FFA9]/30 text-[#00FFA9] px-6 py-3 rounded-lg text-base font-medium hover:bg-[#00FFA9]/20 transition-colors flex items-center gap-3"
         >
           <HelpCircle className="w-5 h-5" />
-          How to Connect
+          How to Connect Wallet
         </button>
       </div>
       <SocialShareModal

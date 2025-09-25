@@ -26,7 +26,7 @@ import { waitForTransactionReceipt } from "@wagmi/core";
 import { toast } from "sonner";
 import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { useConnectModal } from "@rainbow-me/rainbowkit";
-import { HelpCircle } from "lucide-react";
+import { HelpCircle, Pointer } from "lucide-react";
 
 const StakeClaim = () => {
   const { address, isConnected } = useAccount();
@@ -398,11 +398,11 @@ const StakeClaim = () => {
         {/* Add the button OUTSIDE and BELOW the BackgroundGradient */}
         <div className="mt-4 flex justify-center">
           <button
-            onClick={scrollToTutorial} // popup wali jagah yeh lagao
-            className="bg-[#00FFA9]/10 border border-[#00FFA9]/30 text-[#00FFA9] px-6 py-3 rounded-lg text-base font-medium hover:bg-[#00FFA9]/20 transition-colors flex items-center gap-3"
+            onClick={scrollToTutorial}
+            className="group bg-[#00FFA9]/10 border border-[#00FFA9]/30 text-[#00FFA9] px-6 py-3 rounded-lg text-base font-medium hover:bg-[#00FFA9]/20 transition-colors flex items-center gap-3"
+            style={{ cursor: "pointer" }}
           >
-            <HelpCircle className="w-5 h-5" />
-            How to Connect
+            How to Connect Wallet
           </button>
         </div>
       </div>
