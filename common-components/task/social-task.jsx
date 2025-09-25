@@ -22,6 +22,7 @@ import Link from "next/link";
 import SocialShareModal from "./social-share-modal";
 import { useSearchParams } from "next/navigation";
 import CopyToClipboard from "react-copy-to-clipboard";
+import { HelpCircle } from "lucide-react";
 
 const validationSchema = Yup.object({
   twitter: Yup.string().trim().required("X id is required."),
@@ -87,6 +88,16 @@ const SocialTask = ({ userDataRefetch }) => {
         }
       },
     });
+
+  const scrollToTutorial = () => {
+    const element = document.getElementById("wallet-tutorial-section");
+    if (element) {
+      element.scrollIntoView({
+        behavior: "smooth",
+        block: "start",
+      });
+    }
+  };
 
   const validateShares = () => {
     try {
@@ -306,6 +317,15 @@ const SocialTask = ({ userDataRefetch }) => {
           </div>
         )}
       </BackgroundGradient>
+      <div className="mt-4 flex justify-center">
+        <button
+          onClick={scrollToTutorial} 
+          className="bg-[#00FFA9]/10 border border-[#00FFA9]/30 text-[#00FFA9] px-6 py-3 rounded-lg text-base font-medium hover:bg-[#00FFA9]/20 transition-colors flex items-center gap-3"
+        >
+          <HelpCircle className="w-5 h-5" />
+          How to Connect
+        </button>
+      </div>
       <SocialShareModal
         open={shareModalState}
         close={() => setShareModalState(false)}

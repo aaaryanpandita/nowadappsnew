@@ -10,6 +10,7 @@ import  AirdropTime  from "@/common-components/home/AirdropTime";
 import NextGenSection from "@/common-components/home/NextGenSection";
 import { TimeLineSection } from "@/common-components/home/TimeLineSection";
 import FAQSection from "@/common-components/home/FAQSection";
+import WalletTutorialSection from "@/common-components/home/WalletTutorialSection"
 export default function Home() {
   return (
     <div>
@@ -23,6 +24,7 @@ export default function Home() {
         <ChartSection />
         <AirdropTime/>
         <TimeLineSection />
+        <WalletTutorialSection/>
         <FAQSection/>
         {/* <MarqueeSection /> */}
       </div>
